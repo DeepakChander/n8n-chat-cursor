@@ -1,0 +1,39 @@
+{
+    "name": "n8n-dev-link",
+    "version": "1.0.0",
+    "description": "CLI tool to manage n8n workflows from your IDE",
+    "main": "dist/index.js",
+    "bin": {
+      "n8n-dev-link": "./bin/n8n-dev-link"
+    },
+    "scripts": {
+      "build": "tsc",
+      "dev": "ts-node --transpile-only src/index.ts",
+      "start": "node dist/index.js",
+      "upload": "ts-node --transpile-only src/index.ts upload",
+      "rename": "ts-node --transpile-only src/index.ts rename",
+      "execute": "ts-node --transpile-only src/index.ts execute",
+      "activate": "ts-node --transpile-only src/index.ts activate",
+      "deactivate": "ts-node --transpile-only src/index.ts deactivate",
+      "list": "ts-node --transpile-only src/index.ts list",
+      "test-connection": "ts-node --transpile-only src/test-connection.ts",
+      "debug": "ts-node --transpile-only src/debug.ts"
+    },
+    "keywords": ["n8n", "cli", "workflow", "automation"],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+      "axios": "^1.6.0",
+      "chalk": "^4.1.2",
+      "commander": "^11.1.0",
+      "dotenv": "^16.3.1",
+      "ora": "^5.4.1",
+      "inquirer": "^8.2.6"
+    },
+    "devDependencies": {
+      "@types/inquirer": "^9.0.7",
+      "@types/node": "^20.10.0",
+      "ts-node": "^10.9.1",
+      "typescript": "^5.3.2"
+    }
+  }
